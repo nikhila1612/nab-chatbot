@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAB Banking Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>NAB Banking Assistant</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="info-panel">
+      <h2>Suggested Questions</h2>
+      <div class="suggestions">
+  <button onclick="useSuggestion('How do I change or close my NAB account?')">
+    How do I change or close my NAB account?
+  </button>
+
+  <button onclick="useSuggestion('How do I change the preferred name for my NAB account?')">
+    How do I change the preferred name for my NAB account?
+  </button>
+
+  <button onclick="useSuggestion('How do I create a PayID for my business?')">
+    How do I create a PayID for my business?
+  </button>
+
+  <button onclick="useSuggestion('How can administrators reset passwords?')">
+    How can administrators reset passwords?
+  </button>
+
+  <button onclick="useSuggestion('What are NAB home loan interest rates?')">
+    What are NAB home loan interest rates?
+  </button>
+</div>
+
+     
+    </section>
+
+    <section class="chat-panel">
+      <div class="chat-header">
+        <h2>Live Chat</h2>
+      </div>
+
+      <div id="chat-box" class="chat-box">
+        <div class="message bot">
+          Hello. This is the NAB Banking Assistant. Ask a question about NAB services, payments, loans, cards, or support.
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Ask a question ..."
+          autocomplete="off"
+        />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
